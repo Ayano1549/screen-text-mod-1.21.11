@@ -1,0 +1,6 @@
+architectury {
+    common('fabric', 'neoforge')
+}
+dependencies {
+    modImplementation "dev.architectury:architectury:${rootProject.architectury_version}"
+}

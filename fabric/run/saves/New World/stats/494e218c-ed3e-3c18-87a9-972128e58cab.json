@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 225,
+      "minecraft:time_since_rest": 3263,
+      "minecraft:walk_one_cm": 3633,
+      "minecraft:total_world_time": 3595,
+      "minecraft:leave_game": 8,
+      "minecraft:fly_one_cm": 1550,
+      "minecraft:crouch_one_cm": 128,
+      "minecraft:sneak_time": 14,
+      "minecraft:play_time": 3263,
+      "minecraft:jump": 46,
+      "minecraft:time_since_death": 3263,
+      "minecraft:drop": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:jungle_wood": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:jungle_wood": 1
+    }
+  },
+  "DataVersion": 4671
+}

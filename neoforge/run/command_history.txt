@@ -1,0 +1,17 @@
+/stext 123
+/spos bottom_center
+/ssize 3
+/scolor gold
+/swatch start
+/swatch stop
+/stimer 50 countdown
+/stimer 1 countdown
+/stimer 0 countdown
+/stimer 3000 countdown
+/stext 123
+/stimer 3000 countdown
+/spos top_center
+/ssize reset
+/ssize 1.5
+/ssave text false
+/ssave

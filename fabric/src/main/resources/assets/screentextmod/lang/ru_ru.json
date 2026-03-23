@@ -1,0 +1,20 @@
+{
+  "command.screentextmod.stext.set":            "Текст установлен: %s",
+  "command.screentextmod.stext.cleared":        "Текст очищен.",
+  "command.screentextmod.stimer.set":           "Таймер: %s сек",
+  "command.screentextmod.stimer.set_countdown": "Таймер: %s сек (с отсчётом)",
+  "command.screentextmod.stimer.off":           "Таймер выключен.",
+  "command.screentextmod.scolor.set":           "Цвет: %s",
+  "command.screentextmod.scolor.reset":         "Цвет сброшен на белый.",
+  "command.screentextmod.scolor.invalid":       "Неверный цвет. Используй имя (red, green...) или HEX (ff0000).",
+  "command.screentextmod.spos.set":             "Позиция: %s",
+  "command.screentextmod.ssize.set":            "Размер: %s",
+  "command.screentextmod.ssize.reset":          "Размер сброшен до 1.0",
+  "command.screentextmod.sbg.on":               "Фон включён.",
+  "command.screentextmod.sbg.off":              "Фон выключен.",
+  "command.screentextmod.swatch.start":         "Секундомер запущен!",
+  "command.screentextmod.swatch.stop":          "Секундомер остановлен: %s",
+  "command.screentextmod.swatch.reset":         "Секундомер сброшен.",
+  "command.screentextmod.ssave.on":             "Сохранение %s: включено.",
+  "command.screentextmod.ssave.off":            "Сохранение %s: выключено."
+}

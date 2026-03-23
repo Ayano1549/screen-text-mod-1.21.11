@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "screentextmod",
+  "version": "${version}",
+  "name": "ScreenTextMod",
+  "description": "Display custom text anywhere on your HUD",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main":   ["com.screentext.fabric.ScreenTextModFabric"],
+    "client": ["com.screentext.fabric.ScreenTextModFabricClient"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11"
+  }
+}

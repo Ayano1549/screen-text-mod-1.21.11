@@ -1,0 +1,20 @@
+{
+  "command.screentextmod.stext.set":            "Text set: %s",
+  "command.screentextmod.stext.cleared":        "Text cleared.",
+  "command.screentextmod.stimer.set":           "Timer set: %ss",
+  "command.screentextmod.stimer.set_countdown": "Timer set: %ss (with countdown)",
+  "command.screentextmod.stimer.off":           "Timer disabled.",
+  "command.screentextmod.scolor.set":           "Color set: %s",
+  "command.screentextmod.scolor.reset":         "Color reset to white.",
+  "command.screentextmod.scolor.invalid":       "Invalid color. Use a name (red, green...) or HEX (ff0000).",
+  "command.screentextmod.spos.set":             "Position set: %s",
+  "command.screentextmod.ssize.set":            "Scale set: %s",
+  "command.screentextmod.ssize.reset":          "Scale reset to 1.0",
+  "command.screentextmod.sbg.on":               "Background enabled.",
+  "command.screentextmod.sbg.off":              "Background disabled.",
+  "command.screentextmod.swatch.start":         "Stopwatch started!",
+  "command.screentextmod.swatch.stop":          "Stopwatch stopped: %s",
+  "command.screentextmod.swatch.reset":         "Stopwatch reset.",
+  "command.screentextmod.ssave.on":             "Save %s: enabled.",
+  "command.screentextmod.ssave.off":            "Save %s: disabled."
+}

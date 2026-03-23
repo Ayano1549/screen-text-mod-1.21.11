@@ -1,0 +1,50 @@
+/spos bottom_center
+/spos bottom_left
+/stimer 5 countdown
+/schedule
+/swatch
+/swatch start
+/swatch stop
+/stext 12312314234
+/stext
+/swatch stop
+/stimer 5 countdown
+/stext 123
+/ssize 1.2
+/spos bottom_left
+/scolor red
+/scolor blue
+/sbg off
+/sbg on
+/scolor
+/scolor reset
+/ssave text true
+/swatch start
+/swatch stop
+/swatch start
+/swatch stop
+/ssave stopwatch false
+/swatch start
+/ssave text false
+/stext 123
+/ssave text true
+/stext Hello World
+/scolor red
+/ssize 2
+/spos bottom_center
+/sbg off
+/sbg on
+/stimer 5 countdown
+/swatch start
+/swatch stop
+/swatch start
+/swatch reset
+/stext 123
+/ssave text true
+/stext htrsesfdadASGHD
+/swatch start
+/stext 123
+/stext 4
+//stext test123
+/stext test123
+/stext 12345

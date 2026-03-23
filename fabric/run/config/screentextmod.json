@@ -1,0 +1,14 @@
+{
+  "saveText": true,
+  "saveStopwatch": false,
+  "textColor": -1,
+  "textScale": 1.2,
+  "showBackground": true,
+  "position": "BOTTOM_LEFT",
+  "displayText": "123",
+  "timerEndMs": -1,
+  "showCountdown": false,
+  "stopwatchRunning": false,
+  "stopwatchFrozenMs": 16836,
+  "stopwatchStartMs": 1774252722676
+}
